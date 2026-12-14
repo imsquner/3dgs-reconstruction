@@ -4,6 +4,12 @@
 
 项目接入 GS-ICP 与 OOOSplat 两条室内高斯重建路线，以 Open3D 里程计和 TSDF 处理 C3VD 内镜序列，并通过独立播放器查看 Flow4DGS-SLAM 动态结果。仓库提供数据准备、上游适配、场景配置和网页查看器。
 
+[![RGB-D 高斯建图、离线重建、医学表面重建与动态回放](docs/media/3dgs-method.png)](docs/media/3dgs-method.png)
+
+[查看高清图](docs/media/3dgs-method.png) · [下载 PDF](docs/media/3dgs-method.pdf)
+
+图 c 是基于 Replica office0 的 AI 辅助插画，相机路径为示意。图 b、f 包含项目截图，图 g 展示跟踪耗时与帧到达后的处理延迟。
+
 ---
 
 ## 🎬 视频与图片
